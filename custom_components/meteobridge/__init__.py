@@ -142,8 +142,8 @@ async def _async_get_or_create_nvr_device_in_registry(
         identifiers={(DOMAIN, entry.unique_id)},
         manufacturer=DEFAULT_BRAND,
         name=f"{device_data.station} ({device_data.ip})",
-        model=device_data.platform,
-        sw_version=device_data.swversion,
+        model=str(device_data.platform),
+        sw_version=str(device_data.swversion),
     )
 
 
